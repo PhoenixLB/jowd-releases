@@ -1,9 +1,9 @@
 {
-  "version": "2.2.2",
-  "windows": "https://github.com/PhoenixLB/justonweb-downloader-releases/releases/download/v2.2.2/JOWD-Setup-v2.2.2.exe",
-  "macos":   "https://github.com/PhoenixLB/justonweb-downloader-releases/releases/download/v2.2.2/JOWD-v2.2.2.dmg",
+  "version": "2.2.3",
+  "windows": "https://github.com/PhoenixLB/justonweb-downloader-releases/releases/download/v2.2.3/JOWD-Setup-v2.2.3.exe",
+  "macos":   "https://github.com/PhoenixLB/justonweb-downloader-releases/releases/download/v2.2.3/JOWD-v2.2.3.dmg",
   "sha256": {
-    "windows": "7d958128d4cdeb0cb814a166692cdeaf70ba6ae917257db176df92f28b6f4842",
-    "macos":   "b96a45b74ffbb09ca4e18d64f7066993fb4be27b0fdb8b5b7bdbf90469e3c329"
+    "windows": "bffec53b4175815afb341401c1aeb153ba42e1d8e35876da4250e528ea6f96a8",
+    "macos":   "019c210b9420f679479486e96587e37fe5472390af8abdc7e4865c85121e6f01"
   }
 }
